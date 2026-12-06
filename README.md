@@ -7,7 +7,17 @@ A pair of editor themes by Robert Iyitor, inspired by the code examples on the T
 | Tailwind Dark | Navy `#0F131E` | Sky `#74D4FF` | Pink `#F472B6` |
 | Tailwind Light | White `#FFFFFF` | Sky `#0369A1` | Pink `#BE185D` |
 
-The themes also style the terminal, Git changes, and diagnostics. The string color applies to ordinary quoted text as well as class lists.
+## Preview
+
+**Dark mode**
+
+![Tailwind Dark applied to a Next.js dashboard in Zed](assets/tailwind-v4-theme-preview.png)
+
+**Light mode**
+
+![Tailwind Light applied to a Next.js dashboard in Zed](assets/tailwind-v4-theme-preview-light.png)
+
+Both themes also style the terminal, Git changes, and diagnostics. The string color applies to ordinary quoted text as well as class lists.
 
 ## Install from source
 
@@ -17,7 +27,7 @@ The themes also style the terminal, Git changes, and diagnostics. The string col
 
 ## Follow your system appearance
 
-Add the following theme setting to your Zed settings.
+To have Zed switch between Tailwind Light and Tailwind Dark automatically when your system appearance changes, add this to your Zed settings:
 
 ```json
 {
