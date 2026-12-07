@@ -1,6 +1,6 @@
 # Tailwind V4 for Zed
 
-A pair of editor themes by Robert Iyitor, inspired by the code examples on the Tailwind CSS v4 website. Both use blue for quoted utility classes, slate for attribute names, and pink for tags.
+A pair of editor themes by Robert Iyitor, inspired by the code examples on the Tailwind CSS v4 website. Both use blue for quoted utility classes, slate for attribute names, and pink for tags. Tailwind Dark uses pink for CSS selectors and mint for custom properties. In JSON, pale slate keys stand apart from sky-blue strings.
 
 | Variant | Editor background | Quoted classes | Tags |
 | --- | --- | --- | --- |

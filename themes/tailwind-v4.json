@@ -195,6 +195,15 @@
           "tag": {
             "color": "#F472B6"
           },
+          "selector.class": {
+            "color": "#FB64B6"
+          },
+          "selector.id": {
+            "color": "#FB64B6"
+          },
+          "selector.pseudo": {
+            "color": "#FB64B6"
+          },
           "preproc": {
             "color": "#F472B6"
           },
@@ -206,7 +215,7 @@
             "font_weight": 700
           },
           "function": {
-            "color": "#7DD3FC"
+            "color": "#BEDBFF"
           },
           "function.method": {
             "color": "#7DD3FC"
@@ -224,16 +233,22 @@
             "color": "#7DD3FC"
           },
           "property": {
-            "color": "#67E8F9"
+            "color": "#74D4FF"
+          },
+          "property.json_key": {
+            "color": "#CAD5E2"
           },
           "variable.special": {
-            "color": "#67E8F9"
+            "color": "#96F7E4"
           },
           "string.special.symbol": {
             "color": "#67E8F9"
           },
           "string": {
             "color": "#74D4FF"
+          },
+          "string.special": {
+            "color": "#F8FAFC"
           },
           "string.regex": {
             "color": "#86EFAC"
@@ -256,29 +271,35 @@
           "constant": {
             "color": "#C4B5FD"
           },
+          "constant.builtin": {
+            "color": "#E2E8F0"
+          },
+          "type.unit": {
+            "color": "#CBFBF1"
+          },
           "namespace": {
             "color": "#C4B5FD"
           },
           "number": {
-            "color": "#FDBA74"
+            "color": "#F8FAFC"
           },
           "operator": {
-            "color": "#94A3B8"
+            "color": "#CAD5E2"
           },
           "punctuation": {
-            "color": "#94A3B8"
+            "color": "#CAD5E2"
           },
           "punctuation.bracket": {
-            "color": "#94A3B8"
+            "color": "#CAD5E2"
           },
           "punctuation.delimiter": {
-            "color": "#94A3B8"
+            "color": "#CAD5E2"
           },
           "punctuation.list_marker": {
             "color": "#94A3B8"
           },
           "variable": {
-            "color": "#E5E7EB"
+            "color": "#96F7E4"
           },
           "comment": {
             "color": "#6B7280"
