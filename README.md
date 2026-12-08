@@ -1,5 +1,7 @@
 # Tailwind V4 for Zed
 
+![Tailwind Dark and Tailwind Light in Zed, with the same React component and its Tailwind CSS classes shown side by side](assets/tailwind-v4-banner.png)
+
 A pair of editor themes by Robert Iyitor, inspired by the code examples on the Tailwind CSS v4 website. Both use blue for quoted utility classes, slate for attribute names, and pink for tags. Tailwind Dark uses pink for CSS selectors and mint for custom properties. In JSON, pale slate keys stand apart from sky-blue strings.
 
 | Variant | Editor background | Quoted classes | Tags |
@@ -11,11 +13,11 @@ A pair of editor themes by Robert Iyitor, inspired by the code examples on the T
 
 **Dark mode**
 
-![Tailwind Dark applied to a Next.js dashboard in Zed](assets/tailwind-v4-theme-preview.png)
+[![React component in skeletons.tsx using Tailwind Dark in Zed](assets/tailwind-v4-theme-preview.png)](assets/tailwind-v4-theme-preview.png)
 
 **Light mode**
 
-![Tailwind Light applied to a Next.js dashboard in Zed](assets/tailwind-v4-theme-preview-light.png)
+[![React component in skeletons.tsx using Tailwind Light in Zed](assets/tailwind-v4-theme-preview-light.png)](assets/tailwind-v4-theme-preview-light.png)
 
 Both themes also style the terminal, Git changes, and diagnostics. The string color applies to ordinary quoted text as well as class lists.
 
